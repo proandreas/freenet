@@ -4,15 +4,15 @@
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Свободный доступ в интернет — Приватный VLESS доступ на 30 дней</title>
-    <!-- Tailwind CSS для стильного и быстрого интерфейса -->
+    <!-- Tailwind CSS for modern and fast interface -->
     <script src="https://cdn.tailwindcss.com"></script>
-    <!-- Подключение шрифта Inter для лучшей читаемости -->
+    <!-- Inter font for better readability -->
     <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800&display=swap" rel="stylesheet">
     <style>
         body {
             font-family: 'Inter', sans-serif;
         }
-        /* Анимированные фоновые свечения для премиального вида */
+        /* Animated background glows for premium look */
         .glow-sphere {
             filter: blur(120px);
             opacity: 0.15;
@@ -22,206 +22,212 @@
 </head>
 <body class="bg-slate-950 text-slate-100 min-h-screen selection:bg-indigo-500 selection:text-white relative overflow-x-hidden">
 
-    <div class="absolute top-20 left-1/4 w-96 h-96 bg-indigo-600 rounded-full glow-sphere"></div>
-    <div class="absolute top-[800px] right-1/4 w-80 h-80 bg-violet-600 rounded-full glow-sphere"></div>
-    <div class="absolute bottom-40 left-1/3 w-96 h-96 bg-cyan-600 rounded-full glow-sphere"></div>
+    <!-- Background glowing spheres -->
+    <div class="absolute top-10 left-1/2 -translate-x-1/2 w-72 h-72 sm:w-96 sm:h-96 bg-indigo-600 rounded-full glow-sphere"></div>
+    <div class="absolute top-[800px] right-10 w-64 h-64 sm:w-80 sm:h-80 bg-violet-600 rounded-full glow-sphere"></div>
+    <div class="absolute bottom-20 left-10 w-72 h-72 sm:w-96 sm:h-96 bg-cyan-600 rounded-full glow-sphere"></div>
 
-    <header class="sticky top-0 z-40 backdrop-blur-md bg-slate-950/80 border-b border-slate-900">
-        <div class="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8 h-16 flex items-center justify-between">
-            <div class="flex items-center space-x-3">
-                <!-- Иконка щита / безопасности -->
-                <svg class="w-8 h-8 text-indigo-500" fill="none" stroke="currentColor" viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg">
+    <!-- Sticky Header -->
+    <header class="sticky top-0 z-40 backdrop-blur-md bg-slate-950/80 border-b border-slate-900/80">
+        <div class="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8 h-16 flex items-center justify-between gap-4">
+            <div class="flex items-center space-x-2 sm:space-x-3 min-w-0">
+                <!-- Shield Icon -->
+                <svg class="w-6 h-6 sm:w-8 sm:h-8 text-indigo-500 shrink-0" fill="none" stroke="currentColor" viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg">
                     <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M9 12l2 2 4-4m5.618-4.016A11.955 11.955 0 0112 2.944a11.955 11.955 0 01-8.618 3.04A12.02 12.02 0 003 9c0 5.591 3.824 10.29 9 11.622 5.176-1.332 9-6.03 9-11.622 0-1.042-.133-2.052-.382-3.016z"></path>
                 </svg>
-                <span class="font-extrabold text-lg tracking-tight bg-gradient-to-r from-indigo-400 to-violet-400 bg-clip-text text-transparent">Свободный Доступ</span>
+                <span class="font-extrabold text-base sm:text-lg tracking-tight bg-gradient-to-r from-indigo-400 to-violet-400 bg-clip-text text-transparent truncate">Свободный Доступ</span>
             </div>
-            <nav class="hidden md:flex space-x-8 text-sm font-medium text-slate-400">
+            <nav class="hidden md:flex space-x-6 lg:space-x-8 text-sm font-medium text-slate-400">
                 <a href="#about" class="hover:text-white transition">Почему мы</a>
                 <a href="#pricing" class="hover:text-white transition">Тариф</a>
                 <a href="#apps" class="hover:text-white transition">Скачать v2RayTun</a>
                 <a href="#instructions" class="hover:text-white transition">Инструкция</a>
             </nav>
-            <div>
-                <a href="#pricing" class="inline-flex items-center justify-center px-4 py-2 text-sm font-semibold text-white bg-indigo-600 hover:bg-indigo-500 rounded-lg transition shadow-lg shadow-indigo-600/20">
+            <div class="shrink-0">
+                <a href="#pricing" class="inline-flex items-center justify-center px-3.5 py-1.5 sm:px-4 sm:py-2 text-xs sm:text-sm font-semibold text-white bg-indigo-600 hover:bg-indigo-500 rounded-lg transition shadow-lg shadow-indigo-600/20">
                     Купить доступ
                 </a>
             </div>
         </div>
     </header>
 
-    <main class="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8 pt-10 pb-20 relative z-10">
-        <section class="text-center py-12 md:py-20">
-            <div class="inline-flex items-center space-x-2 bg-indigo-500/10 border border-indigo-500/20 rounded-full px-4 py-1.5 mb-6">
-                <span class="w-2 h-2 rounded-full bg-emerald-400 animate-pulse"></span>
-                <span class="text-xs font-semibold text-indigo-300 tracking-wider uppercase">Протокол VLESS • Полная анонимность</span>
+    <main class="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8 pt-8 pb-16 relative z-10">
+        <!-- Hero Section -->
+        <section class="text-center py-8 sm:py-16 md:py-20">
+            <div class="inline-flex items-center space-x-2 bg-indigo-500/10 border border-indigo-500/20 rounded-full px-3.5 py-1 mb-5 sm:mb-6 max-w-full">
+                <span class="w-1.5 h-1.5 rounded-full bg-emerald-400 animate-pulse shrink-0"></span>
+                <span class="text-[10px] sm:text-xs font-semibold text-indigo-300 tracking-wider uppercase truncate">Протокол VLESS • Полная анонимность</span>
             </div>
-            <h1 class="text-4xl sm:text-6xl font-black tracking-tight mb-6 bg-gradient-to-b from-white to-slate-300 bg-clip-text text-transparent">
+            <h1 class="text-3xl sm:text-5xl md:text-6xl font-black tracking-tight mb-4 sm:mb-6 bg-gradient-to-b from-white to-slate-300 bg-clip-text text-transparent leading-tight sm:leading-none">
                 Свободный доступ <br class="hidden sm:inline">в интернет
             </h1>
-            <p class="max-w-2xl mx-auto text-lg text-slate-400 leading-relaxed mb-10">
+            <p class="max-w-2xl mx-auto text-sm sm:text-base md:text-lg text-slate-400 leading-relaxed mb-8 sm:mb-10 px-2">
                 Максимально быстрый и защищенный VPN-доступ без цензуры на базе ядра <span class="text-slate-200 font-semibold">Xray (VLESS)</span>. Обходит любые блокировки, защищает трафик и не оставляет цифровых следов.
             </p>
-            <div class="flex flex-col sm:flex-row items-center justify-center gap-4">
-                <a href="#pricing" class="w-full sm:w-auto px-8 py-4 bg-gradient-to-r from-indigo-600 to-violet-600 hover:from-indigo-500 hover:to-violet-500 text-white font-semibold rounded-xl transition shadow-xl shadow-indigo-500/25 flex items-center justify-center space-x-2">
+            <div class="flex flex-col sm:flex-row items-center justify-center gap-3 sm:gap-4 max-w-md mx-auto sm:max-w-none">
+                <a href="#pricing" class="w-full sm:w-auto px-6 py-3.5 sm:px-8 sm:py-4 bg-gradient-to-r from-indigo-600 to-violet-600 hover:from-indigo-500 hover:to-violet-500 text-white font-semibold rounded-xl transition shadow-xl shadow-indigo-500/25 flex items-center justify-center space-x-2 text-sm sm:text-base">
                     <span>Подключить на 1 месяц за 500 ₽</span>
-                    <svg class="w-5 h-5" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M14 5l7 7m0 0l-7 7m7-7H3"></path></svg>
+                    <svg class="w-4 h-4 sm:w-5 sm:h-5" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M14 5l7 7m0 0l-7 7m7-7H3"></path></svg>
                 </a>
-                <a href="#instructions" class="w-full sm:w-auto px-8 py-4 bg-slate-900 hover:bg-slate-850 text-slate-300 font-semibold rounded-xl border border-slate-800 transition flex items-center justify-center">
+                <a href="#instructions" class="w-full sm:w-auto px-6 py-3.5 sm:px-8 sm:py-4 bg-slate-900 hover:bg-slate-850 text-slate-300 font-semibold rounded-xl border border-slate-800 transition flex items-center justify-center text-sm sm:text-base">
                     Инструкция по настройке
                 </a>
             </div>
         </section>
 
-        <section id="about" class="grid md:grid-cols-3 gap-8 py-16 border-t border-slate-900">
-            <div class="bg-slate-900/40 border border-slate-800/80 rounded-2xl p-6 backdrop-blur-sm">
-                <div class="w-12 h-12 rounded-xl bg-indigo-500/10 flex items-center justify-center text-indigo-400 mb-4">
-                    <svg class="w-6 h-6" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M12 15v2m-6 4h12a2 2 0 002-2v-6a2 2 0 00-2-2H6a2 2 0 00-2 2v6a2 2 0 002 2zm10-10V7a4 4 0 00-8 0v4h8z"></path></svg>
+        <!-- Features Section -->
+        <section id="about" class="grid gap-6 md:grid-cols-3 py-12 sm:py-16 border-t border-slate-900">
+            <div class="bg-slate-900/40 border border-slate-800/80 rounded-2xl p-5 sm:p-6 backdrop-blur-sm">
+                <div class="w-10 h-10 sm:w-12 sm:h-12 rounded-xl bg-indigo-500/10 flex items-center justify-center text-indigo-400 mb-4">
+                    <svg class="w-5 h-5 sm:w-6 sm:h-6" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M12 15v2m-6 4h12a2 2 0 002-2v-6a2 2 0 00-2-2H6a2 2 0 00-2 2v6a2 2 0 002 2zm10-10V7a4 4 0 00-8 0v4h8z"></path></svg>
                 </div>
-                <h3 class="text-xl font-bold text-slate-100 mb-2">Абсолютный VLESS</h3>
-                <p class="text-slate-400 text-sm leading-relaxed">
+                <h3 class="text-lg sm:text-xl font-bold text-slate-100 mb-2">Абсолютный VLESS</h3>
+                <p class="text-slate-400 text-xs sm:text-sm leading-relaxed">
                     Современный беспарольный протокол с шифрованием XTLS-Vision. Маскируется под обычный веб-трафик (HTTPS). Его невозможно заблокировать или отличить от посещения обычного сайта.
                 </p>
             </div>
-            <div class="bg-slate-900/40 border border-slate-800/80 rounded-2xl p-6 backdrop-blur-sm">
-                <div class="w-12 h-12 rounded-xl bg-indigo-500/10 flex items-center justify-center text-indigo-400 mb-4">
-                    <svg class="w-6 h-6" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M13 10V3L4 14h7v7l9-11h-7z"></path></svg>
+            <div class="bg-slate-900/40 border border-slate-800/80 rounded-2xl p-5 sm:p-6 backdrop-blur-sm">
+                <div class="w-10 h-10 sm:w-12 sm:h-12 rounded-xl bg-indigo-500/10 flex items-center justify-center text-indigo-400 mb-4">
+                    <svg class="w-5 h-5 sm:w-6 sm:h-6" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M13 10V3L4 14h7v7l9-11h-7z"></path></svg>
                 </div>
-                <h3 class="text-xl font-bold text-slate-100 mb-2">Максимальная скорость</h3>
-                <p class="text-slate-400 text-sm leading-relaxed">
+                <h3 class="text-lg sm:text-xl font-bold text-slate-100 mb-2">Максимальная скорость</h3>
+                <p class="text-slate-400 text-xs sm:text-sm leading-relaxed">
                     Каналы до 1 Гбит/с без ограничений по трафику. Смотрите видео в 4K, скачивайте файлы и играйте с минимальным пингом благодаря прямому туннелированию без лишней нагрузки.
                 </p>
             </div>
-            <div class="bg-slate-900/40 border border-slate-800/80 rounded-2xl p-6 backdrop-blur-sm">
-                <div class="w-12 h-12 rounded-xl bg-indigo-500/10 flex items-center justify-center text-indigo-400 mb-4">
-                    <svg class="w-6 h-6" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M9 12l2 2 4-4m5.618-4.016A11.955 11.955 0 0112 2.944a11.955 11.955 0 01-8.618 3.04A12.02 12.02 0 003 9c0 5.591 3.824 10.29 9 11.622 5.176-1.332 9-6.03 9-11.622 0-1.042-.133-2.052-.382-3.016z"></path></svg>
+            <div class="bg-slate-900/40 border border-slate-800/80 rounded-2xl p-5 sm:p-6 backdrop-blur-sm">
+                <div class="w-10 h-10 sm:w-12 sm:h-12 rounded-xl bg-indigo-500/10 flex items-center justify-center text-indigo-400 mb-4">
+                    <svg class="w-5 h-5 sm:w-6 sm:h-6" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M9 12l2 2 4-4m5.618-4.016A11.955 11.955 0 0112 2.944a11.955 11.955 0 01-8.618 3.04A12.02 12.02 0 003 9c0 5.591 3.824 10.29 9 11.622 5.176-1.332 9-6.03 9-11.622 0-1.042-.133-2.052-.382-3.016z"></path></svg>
                 </div>
-                <h3 class="text-xl font-bold text-slate-100 mb-2">Философия "Одноразового Доступа"</h3>
-                <p class="text-slate-400 text-sm leading-relaxed">
+                <h3 class="text-lg sm:text-xl font-bold text-slate-100 mb-2">Философия "Одноразового Доступа"</h3>
+                <p class="text-slate-400 text-xs sm:text-sm leading-relaxed">
                     Мы принципиально не сохраняем связи между вашими платежами, IP и ключами. После окончания тарифа все данные стираются. Никаких следов в сети.
                 </p>
             </div>
         </section>
 
-        <section id="pricing" class="py-16 border-t border-slate-900">
-            <div class="text-center max-w-2xl mx-auto mb-12">
-                <h2 class="text-3xl font-bold text-slate-100 mb-4">Простой и прозрачный тариф</h2>
-                <p class="text-slate-400">Никаких скрытых платежей, подписок и привязок банковских карт. Вы полностью контролируете свои расходы и конфиденциальность.</p>
+        <!-- Pricing Section -->
+        <section id="pricing" class="py-12 sm:py-16 border-t border-slate-900">
+            <div class="text-center max-w-2xl mx-auto mb-10 sm:mb-12">
+                <h2 class="text-2xl sm:text-3xl font-bold text-slate-100 mb-3 sm:mb-4">Простой и прозрачный тариф</h2>
+                <p class="text-xs sm:text-sm text-slate-400 px-4">Никаких скрытых платежей, подписок и привязок банковских карт. Вы полностью контролируете свои расходы и конфиденциальность.</p>
             </div>
 
-            <div class="grid lg:grid-cols-12 gap-8 items-center">
-                <!-- Концепция Безопасности (Слева) -->
-                <div class="lg:col-span-7 bg-slate-900/20 border border-slate-850 rounded-3xl p-8">
-                    <h3 class="text-2xl font-extrabold text-slate-100 mb-6 flex items-center gap-3">
-                        <span class="p-2 bg-indigo-500/10 rounded-lg text-indigo-400">
-                            <svg class="w-6 h-6" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M12 15v2m-6 4h12a2 2 0 002-2v-6a2 2 0 00-2-2H6a2 2 0 00-2 2v6a2 2 0 002 2zm10-10V7a4 4 0 00-8 0v4h8z"></path></svg>
+            <div class="grid lg:grid-cols-12 gap-6 sm:gap-8 items-start">
+                <!-- Security Philosophy (Left) -->
+                <div class="lg:col-span-7 bg-slate-900/20 border border-slate-850 rounded-2xl sm:rounded-3xl p-5 sm:p-8">
+                    <h3 class="text-xl sm:text-2xl font-extrabold text-slate-100 mb-5 sm:mb-6 flex items-center gap-3">
+                        <span class="p-1.5 sm:p-2 bg-indigo-500/10 rounded-lg text-indigo-400 shrink-0">
+                            <svg class="w-5 h-5 sm:w-6 sm:h-6" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M12 15v2m-6 4h12a2 2 0 002-2v-6a2 2 0 00-2-2H6a2 2 0 00-2 2v6a2 2 0 002 2zm10-10V7a4 4 0 00-8 0v4h8z"></path></svg>
                         </span>
                         Почему доступ действует ровно 1 месяц?
                     </h3>
-                    <div class="space-y-4 text-slate-300 text-sm sm:text-base">
+                    <div class="space-y-4 text-slate-300 text-xs sm:text-sm md:text-base">
                         <div class="flex items-start gap-3">
-                            <span class="text-emerald-400 mt-1">✔</span>
+                            <span class="text-emerald-400 mt-0.5 shrink-0">✔</span>
                             <p><strong class="text-slate-100">Ровно 30 дней работы:</strong> Подключение активируется строго с момента оплаты и отключается ровно через 1 месяц.</p>
                         </div>
                         <div class="flex items-start gap-3">
-                            <span class="text-emerald-400 mt-1">✔</span>
+                            <span class="text-emerald-400 mt-0.5 shrink-0">✔</span>
                             <p><strong class="text-slate-100">Безвозвратное удаление конфигурации:</strong> По истечении месяца старый VLESS ключ полностью стирается на сервере. Это делается для невозможности сопоставления вашей личности и сетевой активности за длительный срок.</p>
                         </div>
                         <div class="flex items-start gap-3">
-                            <span class="text-emerald-400 mt-1">✔</span>
+                            <span class="text-emerald-400 mt-0.5 shrink-0">✔</span>
                             <p><strong class="text-slate-100">Новый месяц — новая личность:</strong> Для продолжения пользования вы покупаете совершенно новый ключ. Это гарантирует максимальную приватность и анонимность.</p>
                         </div>
-                        <div class="flex items-start gap-3">
-                            <span class="text-indigo-400 mt-1">ℹ</span>
-                            <p class="text-slate-400 text-xs sm:text-sm">Такой подход исключает ведение единого профиля клиента, лишая злоумышленников или провайдеров возможности анализировать цепочки ваших действий в долгосрочной перспективе.</p>
+                        <div class="flex items-start gap-3 pt-2">
+                            <span class="text-indigo-400 mt-0.5 shrink-0">ℹ</span>
+                            <p class="text-slate-400 text-[11px] sm:text-xs md:text-sm">Такой подход исключает ведение единого профиля клиента, лишая злоумышленников или провайдеров возможности анализировать цепочки ваших действий в долгосрочной перспективе.</p>
                         </div>
                     </div>
                 </div>
 
-                <!-- Карточка Тарифа и Форма Оплаты (Справа) -->
-                <div class="lg:col-span-5 bg-gradient-to-b from-slate-900 to-slate-950 border-2 border-indigo-500/30 rounded-3xl p-6 sm:p-8 relative shadow-2xl shadow-indigo-900/10">
-                    <div class="absolute top-0 right-0 transform translate-x-2 -translate-y-2 bg-indigo-600 text-white text-xs font-bold uppercase tracking-widest px-3 py-1 rounded-full shadow-lg">
+                <!-- Price Card and Checkout Form (Right) -->
+                <div class="lg:col-span-5 bg-gradient-to-b from-slate-900 to-slate-950 border-2 border-indigo-500/30 rounded-2xl sm:rounded-3xl p-5 sm:p-8 relative shadow-2xl shadow-indigo-900/10 w-full">
+                    <div class="absolute top-0 right-0 transform translate-x-2 -translate-y-2 bg-indigo-600 text-white text-[10px] sm:text-xs font-bold uppercase tracking-widest px-2.5 py-1 rounded-full shadow-lg">
                         Безопасно
                     </div>
                     
-                    <div class="mb-6">
-                        <h4 class="text-slate-400 font-semibold text-sm uppercase tracking-wider">Пакет «Свобода»</h4>
-                        <div class="flex items-baseline gap-2 mt-2">
-                            <span class="text-5xl font-black text-white">500 ₽</span>
-                            <span class="text-slate-400">/ 1 месяц</span>
+                    <div class="mb-5 sm:mb-6">
+                        <h4 class="text-slate-400 font-semibold text-xs uppercase tracking-wider">Пакет «Свобода»</h4>
+                        <div class="flex items-baseline gap-2 mt-1 sm:mt-2">
+                            <span class="text-4xl sm:text-5xl font-black text-white">500 ₽</span>
+                            <span class="text-slate-400 text-sm">/ 1 месяц</span>
                         </div>
-                        <p class="text-slate-400 text-xs mt-2">Без подписки, без скрытых списаний, фиксированная плата.</p>
+                        <p class="text-slate-400 text-xs mt-1.5">Без подписки, без скрытых списаний, фиксированная плата.</p>
                     </div>
 
-                    <div class="border-t border-slate-800/80 my-6"></div>
+                    <div class="border-t border-slate-800/80 my-5"></div>
 
-                    <!-- Форма заказа -->
+                    <!-- Checkout Form -->
                     <form id="purchase-form" onsubmit="handlePurchaseSubmit(event)" class="space-y-4">
                         <div>
-                            <label for="email" class="block text-xs font-semibold text-slate-300 uppercase tracking-wider mb-2">Ваша электронная почта *</label>
-                            <input type="email" id="email" required placeholder="example@mail.ru" class="w-full bg-slate-950 border border-slate-800 focus:border-indigo-500 rounded-xl px-4 py-3 text-slate-100 text-sm focus:outline-none focus:ring-1 focus:ring-indigo-500 transition">
-                            <span class="text-[11px] text-slate-500 mt-1 block">На этот email придет письмо с конфигурационным кодом VLESS.</span>
+                            <label for="email" class="block text-[10px] sm:text-xs font-semibold text-slate-300 uppercase tracking-wider mb-1.5">Ваша электронная почта *</label>
+                            <input type="email" id="email" required placeholder="example@mail.ru" class="w-full bg-slate-950 border border-slate-800 focus:border-indigo-500 rounded-xl px-3.5 py-2.5 sm:px-4 sm:py-3 text-slate-100 text-sm focus:outline-none focus:ring-1 focus:ring-indigo-500 transition">
+                            <span class="text-[10px] sm:text-[11px] text-slate-500 mt-1 block">На этот email придет письмо с конфигурационным кодом VLESS.</span>
                         </div>
 
                         <div>
-                            <span class="block text-xs font-semibold text-slate-300 uppercase tracking-wider mb-2">Способ оплаты</span>
-                            <div class="grid grid-cols-2 gap-3">
-                                <label class="border border-slate-800 hover:border-indigo-500/50 rounded-xl p-3 flex flex-col items-center justify-center cursor-pointer bg-slate-950/50 transition relative">
-                                    <input type="radio" name="payment_method" value="sbp" checked class="absolute top-2 right-2 accent-indigo-500">
+                            <span class="block text-[10px] sm:text-xs font-semibold text-slate-300 uppercase tracking-wider mb-1.5">Способ оплаты</span>
+                            <div class="grid grid-cols-2 gap-2.5">
+                                <label class="border border-slate-800 hover:border-indigo-500/50 rounded-xl p-2.5 sm:p-3 flex flex-col items-center justify-center cursor-pointer bg-slate-950/50 transition relative">
+                                    <input type="radio" name="payment_method" value="sbp" checked class="absolute top-1.5 right-1.5 accent-indigo-500">
                                     <span class="text-xs font-bold text-white">СБП / Карта</span>
-                                    <span class="text-[9px] text-slate-400 mt-1">Моментально</span>
+                                    <span class="text-[8px] sm:text-[9px] text-slate-400 mt-0.5">Моментально</span>
                                 </label>
-                                <label class="border border-slate-800 hover:border-indigo-500/50 rounded-xl p-3 flex flex-col items-center justify-center cursor-pointer bg-slate-950/50 transition relative">
-                                    <input type="radio" name="payment_method" value="crypto" class="absolute top-2 right-2 accent-indigo-500">
-                                    <span class="text-xs font-bold text-white">Криптовалюта</span>
-                                    <span class="text-[9px] text-slate-400 mt-1">USDT (TRC20)</span>
+                                <label class="border border-slate-800 hover:border-indigo-500/50 rounded-xl p-2.5 sm:p-3 flex flex-col items-center justify-center cursor-pointer bg-slate-950/50 transition relative">
+                                    <input type="radio" name="payment_method" value="crypto" class="absolute top-1.5 right-1.5 accent-indigo-500">
+                                    <span class="text-xs font-bold text-white">Крипта</span>
+                                    <span class="text-[8px] sm:text-[9px] text-slate-400 mt-0.5">USDT (TRC20)</span>
                                 </label>
                             </div>
                         </div>
 
-                        <button type="submit" class="w-full py-4 bg-gradient-to-r from-indigo-600 to-violet-600 hover:from-indigo-500 hover:to-violet-500 text-white font-bold rounded-xl transition shadow-lg shadow-indigo-600/20 text-sm flex items-center justify-center space-x-2 mt-4">
+                        <button type="submit" class="w-full py-3.5 bg-gradient-to-r from-indigo-600 to-violet-600 hover:from-indigo-500 hover:to-violet-500 text-white font-bold rounded-xl transition shadow-lg shadow-indigo-600/20 text-xs sm:text-sm flex items-center justify-center space-x-2 mt-4">
                             <span>Оплатить 500 ₽ и получить доступ</span>
                         </button>
                     </form>
 
-                    <!-- Оповещение об успешной генерации / Симулятор (Скрыто по умолчанию) -->
-                    <div id="simulation-box" class="hidden mt-6 bg-slate-900 border border-indigo-500/30 rounded-xl p-4 text-slate-200">
+                    <!-- Success Alert / Payment Simulator Box -->
+                    <div id="simulation-box" class="hidden mt-5 bg-slate-900 border border-indigo-500/30 rounded-xl p-4 text-slate-200">
                         <div class="flex items-center gap-2 text-emerald-400 mb-2">
-                            <span class="w-2 h-2 rounded-full bg-emerald-400 animate-pulse"></span>
-                            <span class="text-xs font-bold uppercase">Имитация успешной оплаты:</span>
+                            <span class="w-1.5 h-1.5 rounded-full bg-emerald-400 animate-pulse"></span>
+                            <span class="text-[10px] sm:text-xs font-bold uppercase">Имитация успешной оплаты:</span>
                         </div>
-                        <p class="text-xs text-slate-300 leading-relaxed mb-3">В реальной среде здесь произойдет редирект на платежный шлюз СБП/Карты. <br>После получения оплаты клиенту автоматически улетает письмо следующего вида:</p>
+                        <p class="text-[11px] text-slate-400 leading-relaxed mb-3">В реальной среде здесь произойдет редирект на платежный шлюз. <br>После получения оплаты клиенту автоматически улетает письмо следующего вида:</p>
                         
-                        <div class="bg-slate-950 p-3 rounded-lg border border-slate-850 text-left text-[11px] font-mono select-all relative">
-                            <div class="absolute top-2 right-2 text-[9px] text-emerald-400 font-sans font-bold">Письмо отправлено!</div>
+                        <div class="bg-slate-950 p-2.5 sm:p-3 rounded-lg border border-slate-850 text-left text-[10px] sm:text-[11px] font-mono select-all relative overflow-x-auto">
+                            <div class="absolute top-2 right-2 text-[8px] sm:text-[9px] text-emerald-400 font-sans font-bold bg-slate-950/90 px-1 py-0.5 rounded">Отправлено!</div>
                             <span class="text-slate-500">Кому:</span> <span id="simulated-email" class="text-indigo-300">example@mail.ru</span><br>
                             <span class="text-slate-500">Тема:</span> Ваш доступ "Свободный интернет" (VLESS)<br>
                             <span class="text-slate-500">Инструкция:</span> https://[ваш-сайт].github.io/<br>
                             <span class="text-slate-500">Срок:</span> 30 дней (до <span id="expire-date" class="text-amber-400">...</span>)<br>
                             <span class="text-slate-500">Конфиг VLESS:</span><br>
-                            <span class="text-emerald-400 break-all select-all">vless://962c4c3d-f2ef-4e09-b4d6-0c6114e5a9fa@yourserver.vpn:443?security=reality&sni=google.com&fp=chrome&pbk=vless_key_here&sid=e8a8e3bc&type=tcp&flow=xtls-rprx-vision#Свободный_Доступ_1_Месяц</span>
+                            <span class="text-emerald-400 break-all select-all block mt-1">vless://962c4c3d-f2ef-4e09-b4d6-0c6114e5a9fa@yourserver.vpn:443?security=reality&sni=google.com&fp=chrome&pbk=vless_key_here&sid=e8a8e3bc&type=tcp&flow=xtls-rprx-vision#Свободный_Доступ_1_Месяц</span>
                         </div>
                     </div>
                 </div>
             </div>
         </section>
 
-        <section id="apps" class="py-16 border-t border-slate-900">
-            <div class="text-center max-w-2xl mx-auto mb-12">
-                <h2 class="text-3xl font-bold text-slate-100 mb-4">Скачать приложение v2RayTun</h2>
-                <p class="text-slate-400">Для работы нашего VPN используется бесплатный, быстрый и современный клиент <strong class="text-indigo-400">v2RayTun</strong>. Выберите вашу платформу ниже:</p>
+        <!-- App Download Section -->
+        <section id="apps" class="py-12 sm:py-16 border-t border-slate-900">
+            <div class="text-center max-w-2xl mx-auto mb-10 sm:mb-12">
+                <h2 class="text-2xl sm:text-3xl font-bold text-slate-100 mb-3 sm:mb-4">Скачать приложение v2RayTun</h2>
+                <p class="text-xs sm:text-sm text-slate-400 px-4">Для работы нашего VPN используется бесплатный, быстрый и современный клиент <strong class="text-indigo-400">v2RayTun</strong>. Выберите вашу платформу ниже:</p>
             </div>
 
-            <!-- Сетка Платформ -->
-            <div class="grid sm:grid-cols-2 lg:grid-cols-4 gap-6">
+            <!-- Platform Grid -->
+            <div class="grid gap-4 sm:gap-6 sm:grid-cols-2 lg:grid-cols-4">
                 <!-- Android -->
-                <div class="bg-slate-900/40 border border-slate-850 hover:border-slate-800 rounded-2xl p-6 transition flex flex-col justify-between">
+                <div class="bg-slate-900/40 border border-slate-850 hover:border-slate-800 rounded-2xl p-5 sm:p-6 transition flex flex-col justify-between">
                     <div>
-                        <div class="w-10 h-10 rounded-xl bg-emerald-500/10 text-emerald-400 flex items-center justify-center mb-4">
-                            <!-- Иконка Android -->
-                            <svg class="w-6 h-6" fill="currentColor" viewBox="0 0 24 24"><path d="M17.523 15.3l1.813 3.14a.434.434 0 0 1-.15.592.43.43 0 0 1-.592-.15l-1.832-3.173a10.021 10.021 0 0 1-9.524 0L5.408 18.88a.434.434 0 0 1-.592.15.43.43 0 0 1-.15-.592l1.813-3.14A10.05 10.05 0 0 1 2 9.365a.434.434 0 0 1 .434-.434H5.34a1.144 1.144 0 0 1 1.139-1.139h.566V5.42a1.144 1.144 0 0 1 1.139-1.139h1.132V2.434A1.144 1.144 0 0 1 10.455 1.295h3.09a1.144 1.144 0 0 1 1.139 1.139v1.847h1.132a1.144 1.144 0 0 1 1.139 1.139v2.368h.566a1.144 1.144 0 0 1 1.139 1.139h2.906a.434.434 0 0 1 .434.434c0 2.228-.731 4.316-2.023 6.012zM8.342 9.8a.715.715 0 1 0 0-1.43.715.715 0 0 0 0 1.43zm7.316 0a.715.715 0 1 0 0-1.43.715.715 0 0 0 0 1.43z"/></svg>
+                        <div class="w-9 h-9 sm:w-10 sm:h-10 rounded-xl bg-emerald-500/10 text-emerald-400 flex items-center justify-center mb-3 sm:mb-4">
+                            <!-- Android Icon -->
+                            <svg class="w-5 h-5 sm:w-6 sm:h-6" fill="currentColor" viewBox="0 0 24 24"><path d="M17.523 15.3l1.813 3.14a.434.434 0 0 1-.15.592.43.43 0 0 1-.592-.15l-1.832-3.173a10.021 10.021 0 0 1-9.524 0L5.408 18.88a.434.434 0 0 1-.592.15.43.43 0 0 1-.15-.592l1.813-3.14A10.05 10.05 0 0 1 2 9.365a.434.434 0 0 1 .434-.434H5.34a1.144 1.144 0 0 1 1.139-1.139h.566V5.42a1.144 1.144 0 0 1 1.139-1.139h1.132V2.434A1.144 1.144 0 0 1 10.455 1.295h3.09a1.144 1.144 0 0 1 1.139 1.139v1.847h1.132a1.144 1.144 0 0 1 1.139 1.139v2.368h.566a1.144 1.144 0 0 1 1.139 1.139h2.906a.434.434 0 0 1 .434.434c0 2.228-.731 4.316-2.023 6.012zM8.342 9.8a.715.715 0 1 0 0-1.43.715.715 0 0 0 0 1.43zm7.316 0a.715.715 0 1 0 0-1.43.715.715 0 0 0 0 1.43z"/></svg>
                         </div>
-                        <h4 class="text-lg font-bold text-slate-200">Android</h4>
-                        <p class="text-xs text-slate-400 mt-1 mb-6">Смартфоны, планшеты и ТВ-приставки.</p>
+                        <h4 class="text-base sm:text-lg font-bold text-slate-200">Android</h4>
+                        <p class="text-xs text-slate-400 mt-1 mb-4 sm:mb-6">Смартфоны, планшеты и ТВ-приставки.</p>
                     </div>
                     <div class="space-y-2">
                         <a href="https://play.google.com/store/apps/details?id=com.v2raytun.android" target="_blank" rel="noopener" class="w-full py-2 px-3 bg-slate-800 hover:bg-slate-750 text-xs font-semibold rounded-lg text-center block text-slate-200 transition">
@@ -234,14 +240,14 @@
                 </div>
 
                 <!-- iOS -->
-                <div class="bg-slate-900/40 border border-slate-850 hover:border-slate-800 rounded-2xl p-6 transition flex flex-col justify-between">
+                <div class="bg-slate-900/40 border border-slate-850 hover:border-slate-800 rounded-2xl p-5 sm:p-6 transition flex flex-col justify-between">
                     <div>
-                        <div class="w-10 h-10 rounded-xl bg-indigo-500/10 text-indigo-400 flex items-center justify-center mb-4">
-                            <!-- Иконка iOS -->
-                            <svg class="w-6 h-6" fill="currentColor" viewBox="0 0 24 24"><path d="M18.71 19.5c-.83 1.24-1.71 2.45-3.05 2.47-1.34.03-1.77-.79-3.29-.79-1.53 0-2 .77-3.27.82-1.31.05-2.3-1.32-3.14-2.53C4.25 17 2.94 12.45 4.7 9.39c.87-1.52 2.43-2.48 4.12-2.51 1.28-.02 2.5.87 3.29.87.78 0 2.26-1.07 3.81-.91.65.03 2.47.26 3.64 1.98-.09.06-2.17 1.28-2.15 3.81.03 3.02 2.65 4.03 2.68 4.04-.03.07-.42 1.44-1.38 2.83M15.97 4.17c.66-.81 1.11-1.93.99-3.06-1 .04-2.21.67-2.93 1.49-.62.69-1.16 1.84-1.01 2.96 1.12.09 2.27-.58 2.95-1.39z"/></svg>
+                        <div class="w-9 h-9 sm:w-10 sm:h-10 rounded-xl bg-indigo-500/10 text-indigo-400 flex items-center justify-center mb-3 sm:mb-4">
+                            <!-- iOS Icon -->
+                            <svg class="w-5 h-5 sm:w-6 sm:h-6" fill="currentColor" viewBox="0 0 24 24"><path d="M18.71 19.5c-.83 1.24-1.71 2.45-3.05 2.47-1.34.03-1.77-.79-3.29-.79-1.53 0-2 .77-3.27.82-1.31.05-2.3-1.32-3.14-2.53C4.25 17 2.94 12.45 4.7 9.39c.87-1.52 2.43-2.48 4.12-2.51 1.28-.02 2.5.87 3.29.87.78 0 2.26-1.07 3.81-.91.65.03 2.47.26 3.64 1.98-.09.06-2.17 1.28-2.15 3.81.03 3.02 2.65 4.03 2.68 4.04-.03.07-.42 1.44-1.38 2.83M15.97 4.17c.66-.81 1.11-1.93.99-3.06-1 .04-2.21.67-2.93 1.49-.62.69-1.16 1.84-1.01 2.96 1.12.09 2.27-.58 2.95-1.39z"/></svg>
                         </div>
-                        <h4 class="text-lg font-bold text-slate-200">iOS (iPhone & iPad)</h4>
-                        <p class="text-xs text-slate-400 mt-1 mb-6">Простая установка через официальный магазин.</p>
+                        <h4 class="text-base sm:text-lg font-bold text-slate-200">iOS (iPhone / iPad)</h4>
+                        <p class="text-xs text-slate-400 mt-1 mb-4 sm:mb-6">Простая установка через официальный магазин.</p>
                     </div>
                     <div class="space-y-2">
                         <a href="https://apps.apple.com/us/app/v2raytun/id6476628951" target="_blank" rel="noopener" class="w-full py-2 px-3 bg-slate-800 hover:bg-slate-750 text-xs font-semibold rounded-lg text-center block text-slate-200 transition">
@@ -251,14 +257,14 @@
                 </div>
 
                 <!-- Windows -->
-                <div class="bg-slate-900/40 border border-slate-850 hover:border-slate-800 rounded-2xl p-6 transition flex flex-col justify-between">
+                <div class="bg-slate-900/40 border border-slate-850 hover:border-slate-800 rounded-2xl p-5 sm:p-6 transition flex flex-col justify-between">
                     <div>
-                        <div class="w-10 h-10 rounded-xl bg-blue-500/10 text-blue-400 flex items-center justify-center mb-4">
-                            <!-- Иконка Windows -->
-                            <svg class="w-6 h-6" fill="currentColor" viewBox="0 0 24 24"><path d="M0 3.449L9.75 2.1v9.451H0V3.449zm0 11.1H9.75v9.45L0 22.651v-8.102zm10.8-13.048L24 0v11.55H10.8V1.501zM10.8 13.1H24v11.4l-13.2-1.85V13.1z"/></svg>
+                        <div class="w-9 h-9 sm:w-10 sm:h-10 rounded-xl bg-blue-500/10 text-blue-400 flex items-center justify-center mb-3 sm:mb-4">
+                            <!-- Windows Icon -->
+                            <svg class="w-5 h-5 sm:w-6 sm:h-6" fill="currentColor" viewBox="0 0 24 24"><path d="M0 3.449L9.75 2.1v9.451H0V3.449zm0 11.1H9.75v9.45L0 22.651v-8.102zm10.8-13.048L24 0v11.55H10.8V1.501zM10.8 13.1H24v11.4l-13.2-1.85V13.1z"/></svg>
                         </div>
-                        <h4 class="text-lg font-bold text-slate-200">Windows</h4>
-                        <p class="text-xs text-slate-400 mt-1 mb-6">Десктопная версия для компьютеров и ПК.</p>
+                        <h4 class="text-base sm:text-lg font-bold text-slate-200">Windows</h4>
+                        <p class="text-xs text-slate-400 mt-1 mb-4 sm:mb-6">Десктопная версия для компьютеров и ПК.</p>
                     </div>
                     <div class="space-y-2">
                         <a href="https://github.com/DigneZzZ/v2raytun/releases" target="_blank" rel="noopener" class="w-full py-2 px-3 bg-slate-800 hover:bg-slate-750 text-xs font-semibold rounded-lg text-center block text-slate-200 transition">
@@ -268,14 +274,14 @@
                 </div>
 
                 <!-- macOS -->
-                <div class="bg-slate-900/40 border border-slate-850 hover:border-slate-800 rounded-2xl p-6 transition flex flex-col justify-between">
+                <div class="bg-slate-900/40 border border-slate-850 hover:border-slate-800 rounded-2xl p-5 sm:p-6 transition flex flex-col justify-between">
                     <div>
-                        <div class="w-10 h-10 rounded-xl bg-slate-500/10 text-slate-300 flex items-center justify-center mb-4">
-                            <!-- Иконка Mac -->
-                            <svg class="w-6 h-6" fill="currentColor" viewBox="0 0 24 24"><path d="M12 2C6.477 2 2 6.477 2 12s4.477 10 10 10 10-4.477 10-10S17.523 2 12 2zm1 14.5h-2v-2h2v2zm0-4.5h-2V7h2v5z"/></svg>
+                        <div class="w-9 h-9 sm:w-10 sm:h-10 rounded-xl bg-slate-500/10 text-slate-300 flex items-center justify-center mb-3 sm:mb-4">
+                            <!-- macOS Icon -->
+                            <svg class="w-5 h-5 sm:w-6 sm:h-6" fill="currentColor" viewBox="0 0 24 24"><path d="M12 2C6.477 2 2 6.477 2 12s4.477 10 10 10 10-4.477 10-10S17.523 2 12 2zm1 14.5h-2v-2h2v2zm0-4.5h-2V7h2v5z"/></svg>
                         </div>
-                        <h4 class="text-lg font-bold text-slate-200">macOS</h4>
-                        <p class="text-xs text-slate-400 mt-1 mb-6">Apple Силикон (M1/M2/M3) и процессоры Intel.</p>
+                        <h4 class="text-base sm:text-lg font-bold text-slate-200">macOS</h4>
+                        <p class="text-xs text-slate-400 mt-1 mb-4 sm:mb-6">Apple Силикон (M1-M3) и процессоры Intel.</p>
                     </div>
                     <div class="space-y-2">
                         <a href="https://apps.apple.com/us/app/v2raytun/id6476628951" target="_blank" rel="noopener" class="w-full py-2 px-3 bg-slate-800 hover:bg-slate-750 text-xs font-semibold rounded-lg text-center block text-slate-200 transition">
@@ -286,152 +292,156 @@
             </div>
         </section>
 
-        <section id="instructions" class="py-16 border-t border-slate-900">
-            <div class="text-center max-w-2xl mx-auto mb-12">
-                <h2 class="text-3xl font-bold text-slate-100 mb-4">Инструкция по настройке</h2>
-                <p class="text-slate-400">Настройка занимает менее 1 минуты. Выполните всего 4 простых шага:</p>
+        <!-- Setup Instructions Section -->
+        <section id="instructions" class="py-12 sm:py-16 border-t border-slate-900">
+            <div class="text-center max-w-2xl mx-auto mb-10 sm:mb-12">
+                <h2 class="text-2xl sm:text-3xl font-bold text-slate-100 mb-3 sm:mb-4">Инструкция по настройке</h2>
+                <p class="text-xs sm:text-sm text-slate-400 px-4">Настройка занимает менее 1 минуты. Выполните всего 4 простых шага:</p>
             </div>
 
-            <div class="grid lg:grid-cols-2 gap-12 items-center">
-                <!-- Текстовые шаги -->
-                <div class="space-y-8">
-                    <!-- Шаг 1 -->
+            <div class="grid lg:grid-cols-2 gap-8 sm:gap-12 items-center">
+                <!-- Text Steps -->
+                <div class="space-y-6 sm:space-y-8">
+                    <!-- Step 1 -->
                     <div class="flex gap-4">
-                        <div class="flex-shrink-0 w-8 h-8 rounded-full bg-indigo-500/10 text-indigo-400 border border-indigo-500/20 flex items-center justify-center font-bold text-sm">
+                        <div class="flex-shrink-0 w-7 h-7 sm:w-8 sm:h-8 rounded-full bg-indigo-500/10 text-indigo-400 border border-indigo-500/20 flex items-center justify-center font-bold text-xs sm:text-sm">
                             1
                         </div>
                         <div>
-                            <h3 class="text-lg font-bold text-slate-200">Установите v2RayTun</h3>
-                            <p class="text-slate-400 text-sm mt-1">Скачайте и установите приложение на ваше устройство из раздела <a href="#apps" class="text-indigo-400 hover:underline">«Скачать v2RayTun»</a> выше.</p>
+                            <h3 class="text-base sm:text-lg font-bold text-slate-200">Установите v2RayTun</h3>
+                            <p class="text-slate-400 text-xs sm:text-sm mt-1">Скачайте и установите приложение на устройство из раздела <a href="#apps" class="text-indigo-400 hover:underline">«Скачать v2RayTun»</a>.</p>
                         </div>
                     </div>
 
-                    <!-- Шаг 2 -->
+                    <!-- Step 2 -->
                     <div class="flex gap-4">
-                        <div class="flex-shrink-0 w-8 h-8 rounded-full bg-indigo-500/10 text-indigo-400 border border-indigo-500/20 flex items-center justify-center font-bold text-sm">
+                        <div class="flex-shrink-0 w-7 h-7 sm:w-8 sm:h-8 rounded-full bg-indigo-500/10 text-indigo-400 border border-indigo-500/20 flex items-center justify-center font-bold text-xs sm:text-sm">
                             2
                         </div>
                         <div>
-                            <h3 class="text-lg font-bold text-slate-200">Скопируйте ваш VLESS ключ</h3>
-                            <p class="text-slate-400 text-sm mt-1">
-                                Извлеките ключ из письма, отправленного на вашу почту после оплаты. Ключ начинается с <code class="text-indigo-300 font-mono text-xs">vless://</code>.
+                            <h3 class="text-base sm:text-lg font-bold text-slate-200">Скопируйте ваш VLESS ключ</h3>
+                            <p class="text-slate-400 text-xs sm:text-sm mt-1">
+                                Извлеките ключ из письма, отправленного на вашу почту после оплаты. Ключ начинается с <code class="text-indigo-300 font-mono text-[11px] sm:text-xs">vless://</code>.
                             </p>
-                            <!-- Тестовый ключ для тренировки пользователя -->
-                            <div class="mt-3 flex items-center gap-2">
-                                <button onclick="copyTestKey()" class="inline-flex items-center px-3 py-1.5 bg-indigo-500/10 hover:bg-indigo-500/20 border border-indigo-500/30 rounded-lg text-xs text-indigo-300 font-medium transition space-x-2">
+                            <!-- Training Key Tool -->
+                            <div class="mt-3 flex flex-wrap items-center gap-2">
+                                <button onclick="copyTestKey()" class="inline-flex items-center px-2.5 py-1.5 bg-indigo-500/10 hover:bg-indigo-500/20 border border-indigo-500/30 rounded-lg text-xs text-indigo-300 font-medium transition space-x-2">
                                     <svg class="w-3.5 h-3.5" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M8 5H6a2 2 0 00-2 2v12a2 2 0 002 2h10a2 2 0 002-2v-1M8 5a2 2 0 002 2h2a2 2 0 002-2M8 5a2 2 0 012-2h2a2 2 0 012 2m0 0h2a2 2 0 012 2v3m2 4H10m0 0l3-3m-3 3l3 3"></path></svg>
-                                    <span id="copy-btn-text">Скопировать тестовый ключ</span>
+                                    <span id="copy-btn-text">Скопировать тест-ключ</span>
                                 </button>
-                                <span class="text-[11px] text-slate-500">Попробуйте кликнуть, чтобы проверить работу импорта!</span>
+                                <span class="text-[10px] sm:text-[11px] text-slate-500">Нажмите для проверки работы буфера.</span>
                             </div>
                         </div>
                     </div>
 
-                    <!-- Шаг 3 -->
+                    <!-- Step 3 -->
                     <div class="flex gap-4">
-                        <div class="flex-shrink-0 w-8 h-8 rounded-full bg-indigo-500/10 text-indigo-400 border border-indigo-500/20 flex items-center justify-center font-bold text-sm">
+                        <div class="flex-shrink-0 w-7 h-7 sm:w-8 sm:h-8 rounded-full bg-indigo-500/10 text-indigo-400 border border-indigo-500/20 flex items-center justify-center font-bold text-xs sm:text-sm">
                             3
                         </div>
                         <div>
-                            <h3 class="text-lg font-bold text-slate-200">Импортируйте ключ в приложение</h3>
-                            <p class="text-slate-400 text-sm mt-1">
-                                Откройте <strong class="text-slate-300">v2RayTun</strong>, нажмите на иконку плюса <strong class="text-indigo-400 text-lg font-bold">+</strong> в правом верхнем углу (на мобильном) или выберите меню импорта на десктопе, затем нажмите <strong class="text-slate-300">«Import from Clipboard»</strong> (Импорт из буфера обмена).
+                            <h3 class="text-base sm:text-lg font-bold text-slate-200">Импортируйте ключ</h3>
+                            <p class="text-slate-400 text-xs sm:text-sm mt-1">
+                                Откройте <strong class="text-slate-300">v2RayTun</strong>, нажмите кнопку <strong class="text-indigo-400 text-base sm:text-lg font-bold">+</strong> в верхнем углу (на мобильном) и выберите <strong class="text-slate-300">«Import from Clipboard»</strong>.
                             </p>
                         </div>
                     </div>
 
-                    <!-- Шаг 4 -->
+                    <!-- Step 4 -->
                     <div class="flex gap-4">
-                        <div class="flex-shrink-0 w-8 h-8 rounded-full bg-indigo-500/10 text-indigo-400 border border-indigo-500/20 flex items-center justify-center font-bold text-sm">
+                        <div class="flex-shrink-0 w-7 h-7 sm:w-8 sm:h-8 rounded-full bg-indigo-500/10 text-indigo-400 border border-indigo-500/20 flex items-center justify-center font-bold text-xs sm:text-sm">
                             4
                         </div>
                         <div>
-                            <h3 class="text-lg font-bold text-slate-200">Подключитесь и наслаждайтесь</h3>
-                            <p class="text-slate-400 text-sm mt-1">Выберите добавленную конфигурацию в списке и нажмите круглую кнопку подключения (обычно снизу посередине) в приложении. Всё готово!</p>
+                            <h3 class="text-base sm:text-lg font-bold text-slate-200">Подключитесь</h3>
+                            <p class="text-slate-400 text-xs sm:text-sm mt-1">Выберите импортированный профиль в списке и активируйте круглую кнопку подключения в центре.</p>
                         </div>
                     </div>
                 </div>
 
-                <!-- Наглядная анимация интерфейса v2raytun (Имитация на Tailwind) -->
-                <div class="bg-slate-900 border border-slate-800 rounded-3xl p-6 shadow-xl relative max-w-sm mx-auto w-full">
-                    <div class="absolute top-4 left-1/2 transform -translate-x-1/2 w-20 h-4 bg-slate-950 rounded-full"></div> <!-- Имитация камеры телефона -->
-                    <div class="flex justify-between items-center mb-6 pt-4">
-                        <span class="text-xs text-slate-400 font-bold">v2RayTun App</span>
-                        <div class="w-6 h-6 rounded-full bg-indigo-500/10 border border-indigo-500/30 flex items-center justify-center text-indigo-400 cursor-pointer hover:bg-indigo-500/20 transition" title="Нажмите плюсик в приложении">
+                <!-- Interface Animation/Simulator Box -->
+                <div class="bg-slate-900 border border-slate-800 rounded-3xl p-5 sm:p-6 shadow-xl relative max-w-sm mx-auto w-full">
+                    <!-- Virtual notch/camera for phone simulator wrapper -->
+                    <div class="absolute top-3 left-1/2 transform -translate-x-1/2 w-16 h-3.5 bg-slate-950 rounded-full hidden sm:block"></div>
+                    <div class="flex justify-between items-center mb-5 pt-2 sm:pt-4">
+                        <span class="text-[10px] sm:text-xs text-slate-400 font-bold uppercase tracking-wider">v2RayTun App</span>
+                        <div class="w-6 h-6 rounded-full bg-indigo-500/10 border border-indigo-500/30 flex items-center justify-center text-indigo-400 cursor-pointer hover:bg-indigo-500/20 transition text-sm font-bold" title="Импорт конфигурации">
                             +
                         </div>
                     </div>
 
-                    <!-- Виртуальный список конфигураций -->
-                    <div class="space-y-3 mb-8">
-                        <div class="bg-slate-950 border border-indigo-500/30 rounded-xl p-3 flex items-center justify-between">
-                            <div class="flex items-center gap-2.5">
-                                <span class="w-3 h-3 rounded-full bg-indigo-500"></span>
-                                <div>
-                                    <div class="text-xs font-bold text-slate-200">Свободный Доступ (VLESS)</div>
-                                    <div class="text-[10px] text-slate-500">vless://yourserver.vpn:443...</div>
+                    <!-- Simulated Configuration Cards -->
+                    <div class="space-y-2.5 mb-6 sm:mb-8">
+                        <div class="bg-slate-950 border border-indigo-500/30 rounded-xl p-3 flex items-center justify-between gap-2">
+                            <div class="flex items-center gap-2.5 min-w-0">
+                                <span class="w-2.5 h-2.5 rounded-full bg-indigo-500 shrink-0"></span>
+                                <div class="min-w-0">
+                                    <div class="text-[11px] sm:text-xs font-bold text-slate-200 truncate">Свободный Доступ (VLESS)</div>
+                                    <div class="text-[9px] sm:text-[10px] text-slate-500 truncate">vless://yourserver.vpn:443...</div>
                                 </div>
                             </div>
-                            <span class="text-[10px] bg-indigo-500/10 text-indigo-300 px-2 py-0.5 rounded-full">Активен</span>
+                            <span class="text-[9px] sm:text-[10px] bg-indigo-500/10 text-indigo-300 px-2 py-0.5 rounded-full shrink-0">Активен</span>
                         </div>
-                        <div class="bg-slate-950/40 border border-slate-850 rounded-xl p-3 flex items-center justify-between opacity-50">
-                            <div class="flex items-center gap-2.5">
-                                <span class="w-3 h-3 rounded-full bg-slate-700"></span>
-                                <div>
-                                    <div class="text-xs font-bold text-slate-400">Пустая конфигурация</div>
-                                    <div class="text-[10px] text-slate-600">---</div>
+                        <div class="bg-slate-950/40 border border-slate-850 rounded-xl p-3 flex items-center justify-between opacity-40">
+                            <div class="flex items-center gap-2.5 min-w-0">
+                                <span class="w-2.5 h-2.5 rounded-full bg-slate-700 shrink-0"></span>
+                                <div class="min-w-0">
+                                    <div class="text-[11px] sm:text-xs font-bold text-slate-400 truncate">Пустой профиль</div>
+                                    <div class="text-[9px] sm:text-[10px] text-slate-600 truncate">---</div>
                                 </div>
                             </div>
                         </div>
                     </div>
 
-                    <!-- Главная кнопка подключения -->
-                    <div class="text-center py-4">
-                        <button id="simulated-connect-btn" onclick="toggleSimulatedConnect()" class="w-24 h-24 rounded-full bg-gradient-to-tr from-slate-950 to-slate-900 border-4 border-slate-800 shadow-xl flex items-center justify-center mx-auto transition-transform hover:scale-105 active:scale-95 group">
-                            <svg id="simulated-power-icon" class="w-10 h-10 text-indigo-400 transition group-hover:text-indigo-300" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                    <!-- Power Switch Connection Core Button -->
+                    <div class="text-center py-2 sm:py-4">
+                        <button id="simulated-connect-btn" onclick="toggleSimulatedConnect()" class="w-20 h-20 sm:w-24 sm:h-24 rounded-full bg-gradient-to-tr from-slate-950 to-slate-900 border-4 border-slate-800 shadow-xl flex items-center justify-center mx-auto transition-all hover:scale-105 active:scale-95 group focus:outline-none">
+                            <svg id="simulated-power-icon" class="w-8 h-8 sm:w-10 sm:h-10 text-indigo-400 transition group-hover:text-indigo-300" fill="none" stroke="currentColor" viewBox="0 0 24 24">
                                 <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M13 10V3L4 14h7v7l9-11h-7z"></path>
                             </svg>
                         </button>
-                        <div id="simulated-status-text" class="text-xs font-semibold text-slate-400 mt-4 uppercase tracking-wider">Нажмите для подключения</div>
+                        <div id="simulated-status-text" class="text-[10px] sm:text-xs font-semibold text-slate-400 mt-4 uppercase tracking-wider">Нажмите для подключения</div>
                     </div>
                 </div>
             </div>
         </section>
     </main>
 
-    <footer class="bg-slate-950 border-t border-slate-900 py-12 relative z-10">
+    <!-- Footer -->
+    <footer class="bg-slate-950 border-t border-slate-900 py-10 sm:py-12 relative z-10">
         <div class="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8">
-            <div class="grid md:grid-cols-2 gap-8 items-center justify-between">
+            <div class="grid md:grid-cols-2 gap-6 sm:gap-8 items-center justify-between">
                 <div>
-                    <div class="flex items-center space-x-3 mb-4">
-                        <svg class="w-6 h-6 text-indigo-500" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                    <div class="flex items-center space-x-3 mb-3 sm:mb-4">
+                        <svg class="w-5 h-5 sm:w-6 sm:h-6 text-indigo-500 shrink-0" fill="none" stroke="currentColor" viewBox="0 0 24 24">
                             <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M9 12l2 2 4-4m5.618-4.016A11.955 11.955 0 0112 2.944a11.955 11.955 0 01-8.618 3.04A12.02 12.02 0 003 9c0 5.591 3.824 10.29 9 11.622 5.176-1.332 9-6.03 9-11.622 0-1.042-.133-2.052-.382-3.016z"></path>
                         </svg>
-                        <span class="font-extrabold text-slate-200">Свободный Доступ в интернет</span>
+                        <span class="font-extrabold text-slate-200 text-sm sm:text-base">Свободный Доступ в интернет</span>
                     </div>
-                    <p class="text-xs text-slate-500 max-w-sm leading-relaxed">
+                    <p class="text-[11px] sm:text-xs text-slate-500 max-w-sm leading-relaxed">
                         Все права защищены. Подключение действует 1 месяц со дня платежа. Новые периоды оплачиваются индивидуально для сохранения максимального уровня вашей конфиденциальности. Мы не собираем и не передаем логи трафика третьим лицам.
                     </p>
                 </div>
-                <div class="text-left md:text-right space-y-2">
-                    <p class="text-xs text-slate-400 font-medium">Возникли вопросы или нужна помощь?</p>
-                    <a href="mailto:support@vpn-freedom.ru" class="inline-block text-sm text-indigo-400 hover:text-indigo-300 font-bold hover:underline">
+                <div class="text-left md:text-right space-y-1">
+                    <p class="text-[11px] sm:text-xs text-slate-400 font-medium">Возникли вопросы или нужна помощь?</p>
+                    <a href="mailto:support@vpn-freedom.ru" class="inline-block text-xs sm:text-sm text-indigo-400 hover:text-indigo-300 font-bold hover:underline">
                         support@vpn-freedom.ru
                     </a>
                 </div>
             </div>
-            <div class="border-t border-slate-900/50 mt-8 pt-8 text-center text-[11px] text-slate-600">
+            <div class="border-t border-slate-900/50 mt-6 sm:mt-8 pt-6 sm:pt-8 text-center text-[10px] sm:text-[11px] text-slate-600">
                 &copy; 2026 Свободный Доступ в Интернет. Проект создан в целях повышения приватности пользователей.
             </div>
         </div>
     </footer>
 
+    <!-- Scripts and Logic -->
     <script>
-        // Копирование тестового ключа для помощи в освоении
+        // Copy temporary demo configuration key
         function copyTestKey() {
             const fakeKey = "vless://962c4c3d-f2ef-4e09-b4d6-0c6114e5a9fa@yourserver.vpn:443?security=reality&sni=google.com&fp=chrome&pbk=vless_key_here&sid=e8a8e3bc&type=tcp&flow=xtls-rprx-vision#Свободный_Доступ_Тестовый";
             
-            // Метод копирования текста, оптимальный для iFrame / старых браузеров
+            // Safe cross-browser clipboard execution logic
             const el = document.createElement('textarea');
             el.value = fakeKey;
             document.body.appendChild(el);
@@ -439,20 +449,20 @@
             document.execCommand('copy');
             document.body.removeChild(el);
 
-            // Обратная связь по кнопке
+            // Change button visual state temporarily
             const btnText = document.getElementById('copy-btn-text');
             btnText.textContent = "Ключ скопирован в буфер!";
             btnText.classList.add("text-emerald-400");
             
             setTimeout(() => {
-                btnText.textContent = "Скопировать тестовый ключ";
+                btnText.textContent = "Скопировать тест-ключ";
                 btnText.classList.remove("text-emerald-400");
             }, 3000);
         }
 
-        // Логика отправки формы заказа
+        // Handle simulation submit and show email output block
         function handlePurchaseSubmit(event) {
-            event.preventDefault(); // Предотвратить отправку страницы
+            event.preventDefault();
             
             const emailValue = document.getElementById('email').value;
             const simEmailElement = document.getElementById('simulated-email');
@@ -460,27 +470,23 @@
             const expireDateElement = document.getElementById('expire-date');
             
             if (emailValue) {
-                // Подсчитываем дату истечения (+30 дней от сегодня)
+                // Calculate expiration date (current date + 30 days)
                 const today = new Date();
                 today.setDate(today.getDate() + 30);
                 const options = { day: 'numeric', month: 'long', year: 'numeric' };
                 const expireStr = today.toLocaleDateString('ru-RU', options);
                 
-                // Внедряем данные в наш визуальный симулятор письма
+                // Set data inside the demo container
                 simEmailElement.textContent = emailValue;
                 expireDateElement.textContent = expireStr;
                 
-                // Показываем симуляционный блок получения
+                // Smooth scroll and reveal the simulation box
                 simBox.classList.remove('hidden');
                 simBox.scrollIntoView({ behavior: 'smooth' });
-
-                // ПРИМЕЧАНИЕ для Владельца сайта:
-                // Сюда можно внедрить переадресацию на форму оплаты (например, ЮMoney/Робокасса/CryptoBot).
-                // Пример: window.location.href = "https://yoomoney.ru/to/ВАШ_КОШЕЛЕК/500?comment=" + encodeURIComponent(emailValue);
             }
         }
 
-        // Интерактивное подключение во встроенном интерфейсе (Имитация работы)
+        // Power trigger simulator inside the graphical widget
         let isConnected = false;
         function toggleSimulatedConnect() {
             const button = document.getElementById('simulated-connect-btn');
